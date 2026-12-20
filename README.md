@@ -41,6 +41,9 @@ MD5.
 
 ## Results
 
+Output of `python -m fraud_detection train` (scikit-learn 1.10; other versions may differ in the
+third decimal):
+
 ```
 train       170884 transactions, 360 frauds
 validation   56961 transactions,  57 frauds
@@ -75,7 +78,7 @@ Limitations:
 
 ## Setup
 
-Requires Python 3.10+.
+Requires Python 3.11+.
 
 ```bash
 python -m venv .venv
